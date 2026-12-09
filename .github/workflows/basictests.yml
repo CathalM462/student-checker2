@@ -49,7 +49,7 @@ jobs:
 
       - name: Test Incorrect Number of Arguments
         run: |
-          if ./student-checker.sh Cathal | grep -q "FAIL"; then
+          if ./student-check.sh Cathal | grep -q "FAIL"; then
             echo "Argument test passed"
           else
             echo "Argument test failed"
